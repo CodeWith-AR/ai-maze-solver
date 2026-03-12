@@ -1,4 +1,4 @@
-# Maze Solver (AIOEL)
+# Maze Solver
 
 This small Python project demonstrates three common graph search algorithms (BFS, DFS, and A*) by solving a maze defined in `maze.txt`.
 
